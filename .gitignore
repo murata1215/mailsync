@@ -1,0 +1,18 @@
+# 依存パッケージ
+node_modules/
+
+# 環境変数（機密情報）
+.env
+
+# 実行時に生成されるファイル
+config/
+logs/
+*.log
+
+# OS 固有ファイル
+.DS_Store
+Thumbs.db
+
+# DevRelay
+.devrelay/
+.devrelay-output/

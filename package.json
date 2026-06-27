@@ -1,0 +1,32 @@
+{
+  "name": "mailsync",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/app.js",
+  "directories": {
+    "doc": "doc"
+  },
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node -r dotenv/config src/app.js",
+    "pm2:start": "pm2 start ecosystem.config.yml",
+    "pm2:stop": "pm2 stop ecosystem.config.yml",
+    "pm2:restart": "pm2 restart ecosystem.config.yml",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@azure/msal-node": "^5.3.0",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "google-auth-library": "^10.9.0",
+    "googleapis": "^173.0.0",
+    "node-cron": "^4.5.0",
+    "sqlite3": "^6.0.1",
+    "winston": "^3.19.0"
+  }
+}
